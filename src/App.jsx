@@ -58,7 +58,7 @@ function App() {
       <section className="relative flex min-h-[90vh] items-end overflow-hidden bg-[#303b32] px-6 pb-16 pt-32 md:min-h-screen md:px-16 md:pb-24">
 
         <img
-          src="/images/hero.jpg"
+          src="/images/hero.webp"
           alt="Mountain landscape"
           className="absolute inset-0 h-full w-full object-cover"
         />
@@ -142,7 +142,7 @@ function App() {
           >
             <div className="relative h-[420px] overflow-hidden rounded-sm">
               <img
-                src="/images/key-monastery.jpg"
+                src="/images/key-monastery.webp"
                 alt="Himalayan Buddhist monastery"
                 className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
               />
@@ -173,7 +173,7 @@ function App() {
           >
             <div className="relative h-[420px] overflow-hidden rounded-sm">
               <img
-                src="/images/chandratal.jpg"
+                src="/images/chandratal.webp"
                 alt="Mountain lake surrounded by mountains"
                 className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
               />
@@ -204,7 +204,7 @@ function App() {
           >
             <div className="relative h-[420px] overflow-hidden rounded-sm">
               <img
-                src="/images/dhankar.jpg"
+                src="/images/dhankar.webp"
                 alt="Remote mountain village landscape"
                 className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
               />
@@ -237,7 +237,7 @@ function App() {
           {/* Image */}
           <div className="relative">
             <img
-              src="/images/travel-guide.jpg"
+              src="/images/travel-guide.webp"
               alt="Snow-covered Himalayan mountains"
               className="h-[450px] w-full object-cover md:h-[650px]"
             />
