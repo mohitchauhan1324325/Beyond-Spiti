@@ -111,18 +111,18 @@ function App() {
         <div className="mb-16 flex flex-col justify-between gap-6 md:flex-row md:items-end">
 
           <div>
-            <p className="mb-5 text-xs font-semibold uppercase tracking-[0.3em] text-[#a17d54]">
+            <p className="mb-5 text-xs font-semibold uppercase tracking-[0.3em] text-[#f0c995]">
               The essence of Spiti
             </p>
 
             <h2 className="font-serif text-5xl leading-tight md:text-7xl">
               Places that stay
               <br />
-              <span className="italic text-[#a17d54]">with you.</span>
+              <span className="italic text-[#f0c995]">with you.</span>
             </h2>
           </div>
 
-          <p className="max-w-sm text-sm leading-7 text-[#77776c]">
+          <p className="max-w-sm text-sm leading-7 text-[#59594f]">
             From centuries-old monasteries to surreal high-altitude lakes,
             discover the places that make Spiti an unforgettable destination.
           </p>
@@ -155,7 +155,7 @@ function App() {
             <div className="flex items-start justify-between border-b border-[#d8d4c9] py-6">
               <div>
                 <h3 className="font-serif text-3xl">Key Monastery</h3>
-                <p className="mt-2 text-sm text-[#77776c]">
+                <p className="mt-2 text-sm text-[#59594f]">
                   A timeless spiritual sanctuary.
                 </p>
               </div>
@@ -186,7 +186,7 @@ function App() {
             <div className="flex items-start justify-between border-b border-[#d8d4c9] py-6">
               <div>
                 <h3 className="font-serif text-3xl">Chandratal Lake</h3>
-                <p className="mt-2 text-sm text-[#77776c]">
+                <p className="mt-2 text-sm text-[#59594f]">
                   Where mountains meet the sky.
                 </p>
               </div>
@@ -217,7 +217,7 @@ function App() {
             <div className="flex items-start justify-between border-b border-[#d8d4c9] py-6">
               <div>
                 <h3 className="font-serif text-3xl">Dhankar Village</h3>
-                <p className="mt-2 text-sm text-[#77776c]">
+                <p className="mt-2 text-sm text-[#59594f]">
                   History carved into the mountains.
                 </p>
               </div>
@@ -243,7 +243,7 @@ function App() {
             />
 
             <div className="absolute bottom-6 left-6 bg-[#f5f3ed] px-6 py-5">
-              <p className="text-xs uppercase tracking-[0.2em] text-[#a17d54]">
+              <p className="text-xs uppercase tracking-[0.2em] text-[#f0c995]">
                 Travel responsibly
               </p>
               <p className="mt-2 font-serif text-2xl">
@@ -254,7 +254,7 @@ function App() {
 
           {/* Content */}
           <div>
-            <p className="mb-6 text-xs font-semibold uppercase tracking-[0.3em] text-[#a17d54]">
+            <p className="mb-6 text-xs font-semibold uppercase tracking-[0.3em] text-[#f0c995]">
               Before you go
             </p>
 
@@ -263,10 +263,10 @@ function App() {
               <br />
               preparation.
               <br />
-              <span className="italic text-[#a17d54]">A lot of wonder.</span>
+              <span className="italic text-[#f0c995]">A lot of wonder.</span>
             </h2>
 
-            <p className="mt-8 max-w-md text-sm leading-8 text-[#77776c]">
+            <p className="mt-8 max-w-md text-sm leading-8 text-[#59594f]">
               Spiti sits at a high altitude, where the landscape is breathtaking
               but the conditions can be challenging. A little preparation will
               make your first journey safer and more enjoyable.
@@ -276,10 +276,10 @@ function App() {
             <div className="mt-10 space-y-7">
 
               <div className="flex gap-5 border-b border-[#ccc7ba] pb-6">
-                <span className="font-serif text-2xl text-[#a17d54]">01</span>
+                <span className="font-serif text-2xl text-[#f0c995]">01</span>
                 <div>
                   <h3 className="font-semibold">Take time to acclimatize</h3>
-                  <p className="mt-2 text-sm leading-6 text-[#77776c]">
+                  <p className="mt-2 text-sm leading-6 text-[#59594f]">
                     Ascend gradually, rest properly and pay attention to
                     symptoms of altitude sickness.
                   </p>
@@ -287,20 +287,20 @@ function App() {
               </div>
 
               <div className="flex gap-5 border-b border-[#ccc7ba] pb-6">
-                <span className="font-serif text-2xl text-[#a17d54]">02</span>
+                <span className="font-serif text-2xl text-[#f0c995]">02</span>
                 <div>
                   <h3 className="font-semibold">Pack for changing weather</h3>
-                  <p className="mt-2 text-sm leading-6 text-[#77776c]">
+                  <p className="mt-2 text-sm leading-6 text-[#59594f]">
                     Carry warm layers, sunscreen, sunglasses and comfortable shoes.
                   </p>
                 </div>
               </div>
 
               <div className="flex gap-5 border-b border-[#ccc7ba] pb-6">
-                <span className="font-serif text-2xl text-[#a17d54]">03</span>
+                <span className="font-serif text-2xl text-[#f0c995]">03</span>
                 <div>
                   <h3 className="font-semibold">Choose your season wisely</h3>
-                  <p className="mt-2 text-sm leading-6 text-[#77776c]">
+                  <p className="mt-2 text-sm leading-6 text-[#59594f]">
                     June to September is generally the most accessible
                     season for exploring Spiti, subject to road conditions.
                   </p>
@@ -309,7 +309,7 @@ function App() {
 
             </div>
 
-            <p className="mt-8 text-xs leading-6 text-[#77776c]">
+            <p className="mt-8 text-xs leading-6 text-[#59594f]">
               Altitude sickness can become serious. Ascend gradually and seek
               medical help if symptoms worsen. Do not continue ascending with symptoms.
             </p>
