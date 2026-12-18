@@ -131,14 +131,14 @@ function App() {
         <div className="mb-16 flex flex-col justify-between gap-6 md:flex-row md:items-end">
 
           <div>
-            <p className="mb-5 text-xs font-semibold uppercase tracking-[0.3em] text-[#9A6B36]">
+            <p className="mb-5 text-xs font-semibold uppercase tracking-[0.3em] text-[#80501F]">
               The essence of Spiti
             </p>
 
             <h2 className="font-serif text-5xl leading-tight md:text-7xl">
               Places that stay
               <br />
-              <span className="italic text-[#9A6B36]">with you.</span>
+              <span className="italic text-[#80501F]">with you.</span>
             </h2>
           </div>
 
@@ -271,7 +271,7 @@ function App() {
             />
 
             <div className="absolute bottom-6 left-6 bg-[#f5f3ed] px-6 py-5">
-              <p className="text-xs uppercase tracking-[0.2em] text-[#9A6B36]">
+              <p className="text-xs uppercase tracking-[0.2em] text-[#80501F]">
                 Travel responsibly
               </p>
               <p className="mt-2 font-serif text-2xl">
@@ -282,7 +282,7 @@ function App() {
 
           {/* Content */}
           <div>
-            <p className="mb-6 text-xs font-semibold uppercase tracking-[0.3em] text-[#9A6B36]">
+            <p className="mb-6 text-xs font-semibold uppercase tracking-[0.3em] text-[#80501F]">
               Before you go
             </p>
 
@@ -291,7 +291,7 @@ function App() {
               <br />
               preparation.
               <br />
-              <span className="italic text-[#9A6B36]">A lot of wonder.</span>
+              <span className="italic text-[#80501F]">A lot of wonder.</span>
             </h2>
 
             <p className="mt-8 max-w-md text-sm leading-8 text-[#59594f]">
@@ -304,7 +304,7 @@ function App() {
             <div className="mt-10 space-y-7">
 
               <div className="flex gap-5 border-b border-[#ccc7ba] pb-6">
-                <span className="font-serif text-2xl text-[#9A6B36]">01</span>
+                <span className="font-serif text-2xl text-[#80501F]">01</span>
                 <div>
                   <h3 className="font-semibold">Take time to acclimatize</h3>
                   <p className="mt-2 text-sm leading-6 text-[#59594f]">
@@ -315,7 +315,7 @@ function App() {
               </div>
 
               <div className="flex gap-5 border-b border-[#ccc7ba] pb-6">
-                <span className="font-serif text-2xl text-[#9A6B36]">02</span>
+                <span className="font-serif text-2xl text-[#80501F]">02</span>
                 <div>
                   <h3 className="font-semibold">Pack for changing weather</h3>
                   <p className="mt-2 text-sm leading-6 text-[#59594f]">
@@ -325,7 +325,7 @@ function App() {
               </div>
 
               <div className="flex gap-5 border-b border-[#ccc7ba] pb-6">
-                <span className="font-serif text-2xl text-[#9A6B36]">03</span>
+                <span className="font-serif text-2xl text-[#80501F]">03</span>
                 <div>
                   <h3 className="font-semibold">Choose your season wisely</h3>
                   <p className="mt-2 text-sm leading-6 text-[#59594f]">
