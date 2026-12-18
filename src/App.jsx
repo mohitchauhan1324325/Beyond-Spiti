@@ -55,16 +55,16 @@ function App() {
 
 
       {/* Hero */}
-      <section className="relative flex min-h-[90vh] items-end overflow-hidden bg-[#303b32] px-6 pb-16 pt-32 md:min-h-screen md:px-16 md:pb-24">
+      <section className="relative flex min-h-[90vh] items-end overflow-hidden bg-[#303b32] px-6 pb-16 pt-32 min-h-[100svh] md:min-h-screen md:px-16 md:pb-24">
 
         {/* Background Image */}
         <img
           src="/images/hero.webp"
-          alt="Scenic mountain landscape of the Himalayas"
+          alt="Mountain landscape"
           fetchPriority="high"
           loading="eager"
           decoding="async"
-          className="absolute inset-0 h-full w-full object-cover"
+          className="absolute inset-0 h-full w-full object-cover object-[center_35%] md:object-center"
         />
 
         {/* Gradient Overlay */}
@@ -118,7 +118,7 @@ function App() {
         </motion.div>
 
         {/* Bottom Right Label */}
-        <div className="absolute bottom-8 right-8 z-10 hidden text-xs font-medium uppercase tracking-[0.25em] text-white md:block">
+        <div className="absolute bottom-5 right-5 z-10 text-[9px] uppercase tracking-[0.18em] text-white/80 sm:bottom-8 sm:right-8 sm:text-xs sm:tracking-[0.25em]">
           The Himalayas · 3,800m+
         </div>
 
