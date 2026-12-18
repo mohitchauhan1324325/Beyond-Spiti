@@ -57,51 +57,71 @@ function App() {
       {/* Hero */}
       <section className="relative flex min-h-[90vh] items-end overflow-hidden bg-[#303b32] px-6 pb-16 pt-32 md:min-h-screen md:px-16 md:pb-24">
 
+        {/* Background Image */}
         <img
           src="/images/hero.webp"
-          alt="Mountain landscape"
+          alt="Scenic mountain landscape of the Himalayas"
+          fetchPriority="high"
+          loading="eager"
+          decoding="async"
           className="absolute inset-0 h-full w-full object-cover"
         />
 
-        <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-black/30" />
+        {/* Gradient Overlay */}
+        <div className="absolute inset-0 bg-gradient-to-b from-black/35 via-black/15 to-black/65" />
 
+        {/* Hero Content */}
         <motion.div
           initial={{ opacity: 0, y: 35 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9 }}
-          className="relative z-10 max-w-4xl"
+          className="relative z-10 w-full max-w-6xl"
         >
-          <p className="mb-6 text-xs font-medium uppercase tracking-[0.35em] text-[#e6c49d] md:text-sm">
-            32.2460° N — 78.0349° E &nbsp; / &nbsp; Himachal Pradesh, India
+          {/* Location */}
+          <p className="mb-6 text-xs font-semibold uppercase tracking-[0.25em] text-[#f0d2ae] sm:tracking-[0.35em] md:text-sm">
+            32.2460° N — 78.0349° E
+            <span className="mx-3">/</span>
+            Himachal Pradesh, India
           </p>
 
-          <h1 className="font-serif text-6xl leading-[0.95] tracking-tight text-white sm:text-7xl md:text-9xl">
+          {/* Main Heading */}
+          <h1 className="max-w-5xl font-serif text-6xl leading-[0.95] tracking-tight text-white sm:text-7xl md:text-8xl lg:text-9xl">
             Find your
             <br />
             way to the
             <br />
-            <span className="italic text-[#e6c49d]">extraordinary.</span>
+            <span className="italic text-[#e6c49d]">
+              extraordinary.
+            </span>
           </h1>
 
-          <div className="mt-9 flex flex-col gap-7 sm:flex-row sm:items-center sm:justify-between">
-            <p className="max-w-sm text-sm leading-7 text-white/80 md:text-base">
-              Far beyond the ordinary lies Spiti — a land of ancient monasteries,
-              endless mountains and unforgettable journeys.
+          {/* Description and CTA */}
+          <div className="mt-9 flex max-w-md flex-col items-start gap-6">
+
+            <p className="text-sm leading-7 text-white md:text-base">
+              Far beyond the ordinary lies Spiti — a land of ancient
+              monasteries, endless mountains and unforgettable journeys.
             </p>
 
             <a
               href="#highlights"
-              className="group flex w-fit items-center gap-4 rounded-full bg-[#e6c49d] px-7 py-4 text-sm font-semibold text-[#202820] transition hover:bg-white"
+              className="group flex w-fit items-center gap-4 rounded-full bg-[#e6c49d] px-7 py-4 text-sm font-semibold text-[#202820] transition duration-300 hover:-translate-y-1 hover:bg-white"
             >
               Discover the valley
-              <ArrowDown size={17} className="transition group-hover:translate-y-1" />
+              <ArrowDown
+                size={17}
+                className="transition-transform group-hover:translate-y-1"
+              />
             </a>
+
           </div>
         </motion.div>
 
-        <div className="absolute bottom-8 right-8 hidden text-xs uppercase tracking-[0.25em] text-white/70 md:block">
+        {/* Bottom Right Label */}
+        <div className="absolute bottom-8 right-8 z-10 hidden text-xs font-medium uppercase tracking-[0.25em] text-white md:block">
           The Himalayas · 3,800m+
         </div>
+
       </section>
 
       {/* Destination Highlights */}
@@ -144,6 +164,8 @@ function App() {
               <img
                 src="/images/key-monastery.webp"
                 alt="Himalayan Buddhist monastery"
+                loading="lazy"
+                decoding="async"
                 className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
               />
 
@@ -175,6 +197,8 @@ function App() {
               <img
                 src="/images/chandratal.webp"
                 alt="Mountain lake surrounded by mountains"
+                loading="lazy"
+                decoding="async"
                 className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
               />
 
@@ -206,6 +230,8 @@ function App() {
               <img
                 src="/images/dhankar.webp"
                 alt="Remote mountain village landscape"
+                loading="lazy"
+                decoding="async"
                 className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
               />
 
@@ -239,6 +265,8 @@ function App() {
             <img
               src="/images/travel-guide.webp"
               alt="Snow-covered Himalayan mountains"
+              loading="lazy"
+              decoding="async"
               className="h-[450px] w-full object-cover md:h-[650px]"
             />
 
